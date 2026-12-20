@@ -31,7 +31,7 @@ for i in range(row):
                 cuadrados += 1
     
         for x in range(1, j + 1):
-            for y in range(1, col - j):       
+            for y in range(1, col - j):
                 # Busca cuadrados rotados
                 if i + x + y >= row:
                     break
