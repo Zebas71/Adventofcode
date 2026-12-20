@@ -34,8 +34,6 @@ for file in input_file:
         with open(file, "r", encoding = "utf-8") as input_txt:
             values = [str(i.strip()) for i in input_txt if i.strip()]
             values_line = "".join(values)
-            # my_input = input_txt.read()
-            # input_ = "roygbv"
 
 total = 0
 for strings in values:
